@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #1c2430;
+  margin: 0;
+}
+
+main {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 8px 0;
+}
+
+h2 {
+  font-size: 1rem;
+  margin: 24px 0 8px;
+}
+
+#status {
+  font-size: 1.25rem;
+  font-weight: bold;
+  min-height: 1.5em;
+}
+
+#message {
+  min-height: 1.5em;
+}
+
+table.board {
+  border-collapse: collapse;
+  margin: 12px auto;
+}
+
+td.cell {
+  border: 2px solid #1c2430;
+  width: 90px;
+  height: 90px;
+  max-width: 26vw;
+  max-height: 26vw;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 2.5rem;
+  font-weight: bold;
+  background: #fff;
+  cursor: pointer;
+  user-select: none;
+}
+
+td.cell.x {
+  color: #b3261e;
+}
+
+td.cell.o {
+  color: #1a5fb4;
+}
+
+/* The square suggested by the Hint button. */
+td.cell.hint {
+  background: #fff3b0;
+  outline: 3px solid #e0a800;
+  outline-offset: -3px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+button {
+  font-size: 1rem;
+  padding: 8px 14px;
+  border: 1px solid #1c2430;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #e4e8ee;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

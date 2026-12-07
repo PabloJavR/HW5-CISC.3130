@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tic-Tac-Toe with BFS &amp; DFS</title>
+  </head>
+  <body>
+    <main>
+      <h1>Tic-Tac-Toe</h1>
+
+      <p id="status" aria-live="polite">Press Start to begin</p>
+
+      <table class="board">
+        <tr>
+          <td class="cell" data-row="0" data-col="0"></td>
+          <td class="cell" data-row="0" data-col="1"></td>
+          <td class="cell" data-row="0" data-col="2"></td>
+        </tr>
+        <tr>
+          <td class="cell" data-row="1" data-col="0"></td>
+          <td class="cell" data-row="1" data-col="1"></td>
+          <td class="cell" data-row="1" data-col="2"></td>
+        </tr>
+        <tr>
+          <td class="cell" data-row="2" data-col="0"></td>
+          <td class="cell" data-row="2" data-col="1"></td>
+          <td class="cell" data-row="2" data-col="2"></td>
+        </tr>
+      </table>
+
+      <div class="controls">
+        <button class="strbtn">Start</button>
+        <button class="restartbtn">Restart</button>
+        <button class="undobtn" disabled>Undo</button>
+      </div>
+
+      <h2>Search the board on screen</h2>
+      <div class="controls">
+        <button class="bfsbtn">Run BFS</button>
+        <button class="dfsbtn">Run DFS</button>
+        <button class="hintbtn">Hint (BFS)</button>
+        <button class="outcomebtn">Count outcomes (DFS)</button>
+      </div>
+
+      <p id="message" aria-live="polite"></p>
+    </main>
+
+    <!-- search.js must load before index.js -->
+    <script src="search.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
